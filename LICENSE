@@ -1,0 +1,54 @@
+Brain Tumor Detection — PROPRIETARY LICENSE
+Copyright (c) 2026 Eyad Qasim Raheem, Baghdad, Iraq. All rights reserved.
+حقوق النشر © 2026 إياد قاسم رحيم، بغداد، العراق. جميع الحقوق محفوظة.
+
+1. Scope. This licence covers this repository and everything in it: source and object code,
+   databases and schemas, designs, interfaces, icons, maps, texts, documentation and plans
+   (together, "the Software"), and anything added to it later.
+
+2. Ownership. The Software is a work protected by the Iraqi Copyright Protection Law No. 3 of
+   1971 as amended by CPA Order No. 83 of 2004, which protects computer programs in source or
+   object code (Art. 2(2)). It is the exclusive property of Eyad Qasim Raheem. It is
+   confidential and unpublished, and is also protected as undisclosed information (Patents Law
+   No. 65 of 1970 as amended by CPA Order No. 81 of 2004). Holding a copy of the Software, or
+   access to this repository, grants no rights. Where a written agreement signed by Eyad Qasim
+   Raheem grants a client or another party a licence, or transfers named rights, that agreement
+   governs those rights only; every right it does not expressly name stays with Eyad Qasim
+   Raheem (Art. 38).
+
+3. No use without a written agreement. No one may use, copy, modify, translate, create
+   derivative works from, distribute, sell, rent, host, deploy or demonstrate to third parties
+   any part of the Software, except under a written agreement signed by Eyad Qasim Raheem that
+   names each right, its extent, purpose, term and place (Arts. 8 and 38).
+
+4. What is not a transfer. Delivering a runnable copy, paying for development, customisation
+   or support, or attending a demonstration does not transfer ownership of, or copyright in,
+   the Software (Arts. 10 bis(a) and 42). No right is granted by implication.
+
+5. Restrictions. Unless a signed agreement says otherwise: no reverse engineering,
+   decompiling or disassembling; no removal or alteration of copyright, licence or
+   attribution notices; no transfer of the Software or of an agreement to another party; use
+   only at the sites and by the users the agreement names.
+
+6. Third-party material. Open-source libraries, fonts and datasets owned by others, and texts,
+   images, logos or data supplied by a client or quoted from another work, are not covered by
+   this licence; they stay with their owners under their own terms.
+
+7. No warranty. Unless a signed agreement says otherwise, the Software is provided "as is",
+   without warranty of any kind.
+
+8. Governing law. This licence is governed by the laws of the Republic of Iraq; the courts of
+   Baghdad have jurisdiction unless the parties agree otherwise in writing.
+
+Contact: eyad@eyadai.dev · https://eyadai.dev
+
+---
+
+ملخص بالعربية: هذا البرنامج مصنف محمي بقانون حماية حق المؤلف العراقي رقم 3 لسنة 1971
+المعدل (م 2/2)، وهو ملك حصري لإياد قاسم رحيم، وسري وغير منشور. لا يحق لأحد استخدامه أو
+نسخه أو تعديله أو توزيعه أو بيعه أو تشغيله أو عرضه على طرف ثالث إلا باتفاق مكتوب موقّع منه
+يحدد كل حق ومداه والغرض منه ومدته ومكانه (م 8 وم 38). تسليم نسخة تشغيلية أو الدفع مقابل
+التطوير أو العرض التجريبي لا ينقل الملكية (م 10 مكررة/أ وم 42). إن وُجد اتفاق مكتوب موقّع
+يمنح جهة ترخيصاً أو ينقل حقوقاً محددة فهو يحكم تلك الحقوق وحدها، وكل ما لم يُذكر فيه صراحةً يبقى
+لإياد قاسم رحيم. المكتبات المفتوحة والخطوط والبيانات والمحتوى الذي يقدّمه العميل تبقى لأصحابها.
+يخضع هذا الترخيص لقوانين جمهورية العراق.
